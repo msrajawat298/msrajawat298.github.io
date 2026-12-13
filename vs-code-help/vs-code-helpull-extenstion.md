@@ -64,3 +64,4 @@ Here is a list of some useful VS Code extensions that can help improve your prod
 
     Overall, these extensions can help you write better code, work more efficiently, and have more fun while doing it. Give them a try and see how they can improve your productivity in VS Code!
 1. https://marketplace.visualstudio.com/items?itemName=Fuzionix.devtool-plus
+2. https://marketplace.visualstudio.com/items?itemName=openai.chatgpt
